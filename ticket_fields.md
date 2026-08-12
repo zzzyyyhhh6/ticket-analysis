@@ -11,3 +11,4 @@
 | `satisfaction` | number | 满意度评分（1-5） |
 | `channel` | string | 来源渠道（在线/电话/邮件） |
 | `is_resolved` | boolean | 是否已解决 |
+<!--注释-->
