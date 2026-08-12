@@ -1,1 +1,1 @@
-用法：python analyze.py [--input tickets.json] [--output report.html]
+用法： python analyze.py [--input tickets.json] [--output report.html]
